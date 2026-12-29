@@ -102,13 +102,13 @@ These findings describe statistical associations and should not be interpreted a
 
 ## Model Performance
 
-Election          AUC     McFadden's Pseudo R²
+\\\Election          AUC     McFadden's Pseudo R²
 ------------------------------------------------
 May 2022          0.838   0.276
 November 2022     0.842   0.289
 March 2024        0.855   0.313
 November 2024     0.820   0.221
-November 2026     0.830   0.266
+November 2026     0.830   0.266\\\
 
 ---
 
