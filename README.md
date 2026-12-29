@@ -42,11 +42,11 @@ The project also focuses on organizing analytical datasets and model results for
 
 ## Tools and Technologies
 
-* **Python**: Data preparation, transformation, analysis, and modeling.
+* **Python** - Data preparation, transformation, analysis, and modeling.
 
-* **Pandas**: Data manipulation and validation.
+* **Pandas** - Data manipulation and validation.
 
-* **Jupyter Notebook**: Analytical workflow and documentation.
+* **Jupyter Notebook** - Analytical workflow and documentation.
 
 * **Statsmodels**: Logistic regression and statistical interpretation.
 
@@ -126,15 +126,15 @@ Individual-level voter records are not included in this public repository. The r
 
 ## Limitations
 
-*The analysis is based on the available data and its quality.
+* The analysis is based on the available data and its quality.
 
-*Logistic regression identifies statistical associations, not causal relationships.
+* Logistic regression identifies statistical associations, not causal relationships.
 
-*Model performance may vary across election cycles.
+* Model performance may vary across election cycles.
 
-*The findings should not be generalized beyond the scope of the analyzed data without further validation.
+* The findings should not be generalized beyond the scope of the analyzed data without further validation.
 
-*The project is an academic analysis and is not an official study commissioned or endorsed by Wake County.
+* The project is an academic analysis and is not an official study commissioned or endorsed by Wake County.
 
 ---
 
