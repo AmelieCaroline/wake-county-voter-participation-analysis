@@ -1,9 +1,10 @@
-# wake-county-voter-participation-analysis
+# Wake County Voter Participation Analysis
+
 Academic data analytics project examining voter participation patterns in Wake County, North Carolina, using Python, logistic regression, and Tableau.
 
-Wake County Voter Participation Analysis
+---
 
-Project Overview
+## Project Overview
 
 This academic data analytics project was completed as part of the BAS 270 coursework at Wake Technical Community College.
 
@@ -13,74 +14,81 @@ Using Python and statistical modeling, I prepared and analyzed voter registratio
 
 The project also focuses on organizing analytical datasets and model results for subsequent reporting and visualization in Tableau.
 
-Project Objectives
+---
 
-Prepare and validate voter registration and election participation datasets.
+## Project Objectives
 
-Explore voter participation patterns across multiple election cycles.
+*Prepare and validate voter registration and election participation datasets.
 
-Examine relationships between voter characteristics and election participation.
+*Explore voter participation patterns across multiple election cycles.
 
-Apply logistic regression to investigate factors associated with voter participation.
+*Examine relationships between voter characteristics and election participation.
 
-Prepare structured analytical outputs for Tableau reporting.
+*Apply logistic regression to investigate factors associated with voter participation.
 
-Business and Analytical Questions
+*Prepare structured analytical outputs for Tableau reporting.
 
-What voter registration characteristics are associated with election participation?
+*Business and Analytical Questions
 
-How do voter participation patterns differ across election cycles?
+*What voter registration characteristics are associated with election participation?
 
-How does historical voting behavior relate to subsequent election participation?
+*How do voter participation patterns differ across election cycles?
 
-How can cleaned voter data and statistical modeling results be organized for Tableau reporting?
+*How does historical voting behavior relate to subsequent election participation?
 
-Tools and Technologies
+*How can cleaned voter data and statistical modeling results be organized for Tableau reporting?
 
-Python: Data preparation, transformation, analysis, and modeling.
+---
 
-Pandas: Data manipulation and validation.
+## Tools and Technologies
 
-Jupyter Notebook: Analytical workflow and documentation.
+* **Python**: Data preparation, transformation, analysis, and modeling.
 
-Statsmodels: Logistic regression and statistical interpretation.
+* **Pandas**: Data manipulation and validation.
 
-Scikit-learn: Model evaluation.
+* **Jupyter Notebook**: Analytical workflow and documentation.
 
-Tableau: Data visualization and reporting.
+* **Statsmodels**: Logistic regression and statistical interpretation.
 
+* **Scikit-learn**: Model evaluation.
 
-Project Workflow
+* **Tableau**: Data visualization and reporting.
 
-1. Data Acquisition
+---
+
+## Project Workflow
+
+#### 1. Data Acquisition
 
 Connected to the online data source, downloaded ZIP archives, extracted CSV files, and loaded the datasets into Python.
 
-2. Data Preparation and Cleaning
+#### 2. Data Preparation and Cleaning
 
 Reviewed data structure, handled missing values, standardized variables, and prepared datasets for analysis.
 
-3. Exploratory Data Analysis
+#### 3. Exploratory Data Analysis
 
 Examined voter characteristics, registration patterns, and participation across election cycles.
 
-4. Feature Engineering
+#### 4. Feature Engineering
 
 Prepared analytical variables for statistical modeling, including demographic categories and historical voting behavior.
 
-5. Logistic Regression Modeling
+#### 5. Logistic Regression Modeling
 
 Developed logistic regression models for multiple election cycles to examine factors associated with voter participation.
 
-6. Model Evaluation
+#### 6. Model Evaluation
 
 Evaluated model performance using the Area Under the ROC Curve (AUC) and McFadden's pseudo R-squared.
 
-7. Tableau Reporting Preparation
+#### 7. Tableau Reporting Preparation
 
 Exported structured datasets and model results for visualization and reporting in Tableau.
 
-Key Findings
+---
+
+## Key Findings
 
 The logistic regression models demonstrated differences in their ability to distinguish between voters and non-voters across election cycles.
 
@@ -90,41 +98,46 @@ Historical voting behavior was positively associated with participation in the m
 
 These findings describe statistical associations and should not be interpreted as evidence of causation.
 
-Model Performance
+---
 
-Election          AUC          McFadden's Pseudo R²
+## Model Performance
 
-May 2022          0.838          0.276
+Election              AUC          McFadden's Pseudo R²
 
-November 2022      0.842          0.289
+May 2022              0.838          0.276
 
-March 2024          0.855          0.313
+November 2022         0.842          0.289
 
-November 2024        0.820          0.221
+March 2024            0.855          0.313
 
-November 2026        0.830          0.266
+November 2024         0.820          0.221
 
+November 2026         0.830          0.266
 
+---
 
-Data Privacy
+## Data Privacy
 
 The project uses voter registration and election participation data obtained from an online public data source.
 
 Individual-level voter records are not included in this public repository. The repository is intended to share the analytical workflow, methodology, and appropriately aggregated results.
 
-Limitations
+---
 
-The analysis is based on the available data and its quality.
+## Limitations
 
-Logistic regression identifies statistical associations, not causal relationships.
+*The analysis is based on the available data and its quality.
 
-Model performance may vary across election cycles.
+*Logistic regression identifies statistical associations, not causal relationships.
 
-The findings should not be generalized beyond the scope of the analyzed data without further validation.
+*Model performance may vary across election cycles.
 
-The project is an academic analysis and is not an official study commissioned or endorsed by Wake County.
+*The findings should not be generalized beyond the scope of the analyzed data without further validation.
 
+*The project is an academic analysis and is not an official study commissioned or endorsed by Wake County.
 
-Author
+---
+
+## Author
 
 Academic project completed as part of the Business Analytics program at Wake Technical Community College.
